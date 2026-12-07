@@ -119,6 +119,10 @@
     '2026-10-12': 'スポーツの日',
     '2026-11-03': '文化の日',
     '2026-11-23': '勤労感謝の日',
+    '2026-12-28': '年末',
+    '2026-12-29': '年末',
+    '2026-12-30': '年末',
+    '2026-12-31': '年末',
     '2027-01-01': '元日',
     '2027-01-11': '成人の日',
     '2027-02-11': '建国記念の日',
@@ -296,7 +300,7 @@
 
     // カレンダー
     html += '<div class="section"><div class="calendar">';
-    html += '<div class="calendar-title">② 日付を選ぶ（土日祝のみ）</div>';
+    html += '<div class="calendar-title">② 日付を選ぶ（土日祝＋年末）</div>';
     html += '<div class="calendar-nav"><button onclick="prevMonth()">‹</button>';
     html += '<div class="calendar-nav-month">' + state.viewYear + '年 ' + (state.viewMonth + 1) + '月</div>';
     html += '<button onclick="nextMonth()">›</button></div>';
@@ -355,10 +359,10 @@
     } else if (!state.activeMember) {
       html += '<div class="section"><div class="hint">👆 まず上の枠で自分の名前を選んでください</div></div>';
     } else {
-      html += '<div class="section"><div class="hint">👆 カレンダーから日付を選んでください<br><small>（土日祝だけ選べます）</small></div></div>';
+      html += '<div class="section"><div class="hint">👆 カレンダーから日付を選んでください<br><small>（土日祝と年末だけ選べます）</small></div></div>';
     }
 
-    html += '<div style="text-align:center;padding:20px;color:#9ca3af;font-size:11px;">v2.3 日付タップ修正版</div>';
+    html += '<div style="text-align:center;padding:20px;color:#9ca3af;font-size:11px;">v2.4 年末対応版</div>';
     document.getElementById('app').innerHTML = html;
   }
 
